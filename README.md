@@ -39,3 +39,10 @@ The JavaFX client processes files locally. The Spring Boot service receives aggr
 | **21** | **4** | **4** | **4** |
 
 <sub>December 2026 · [Public repositories](https://github.com/zhuzhuc?tab=repositories), excluding forks. Language counts use GitHub’s primary language for each repository.</sub>
+
+## Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zhuzhuc/zhuzhuc/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/zhuzhuc/zhuzhuc/output/github-snake.svg" alt="Animated GitHub contribution calendar for zhuzhuc" />
+</picture>
